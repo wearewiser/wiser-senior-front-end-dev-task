@@ -80,8 +80,9 @@ This task covers both design accuracy and engineering judgement:
 - Accessibility — sensible semantic HTML, keyboard support, and ARIA where appropriate, without being prompted
 - Clean, readable component structure
 - A sensible data-fetching approach, with loading and error states handled
+- Sensible handling of missing/empty fields (schema validation, e.g. zod/yup)
 - A functional search/filter experience
-- Unit tests for at least one component
+- Unit tests — prioritised on the logic side (e.g. job search/filter), plus at least one component
 - Clear reasoning in your README (see below)
 
 Feel free to stick with system fonts — no need to match the exact typeface.
