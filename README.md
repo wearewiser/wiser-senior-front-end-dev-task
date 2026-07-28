@@ -94,6 +94,16 @@ Feel free to stick with system fonts — no need to match the exact typeface.
 
 ---
 
+## 🤖 Use of AI
+
+Using AI tools (Copilot, ChatGPT, Claude, etc.) is completely fine — they’re part of a modern frontend workflow and we use them too.
+
+What we’re **not** looking for is the task pasted wholesale into an AI with the output submitted untouched. You should understand every line you submit and be able to justify the decisions behind it — the README write-up below is where you demonstrate that thinking, and if you progress to the next stage we’ll ask you to walk us through your code and reasoning.
+
+In short: use AI to help you build and learn, not to build the whole thing for you.
+
+---
+
 ## 📝 In your README
 
 Please add a short section to your README explaining your thinking, not just what you built:
