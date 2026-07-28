@@ -8,7 +8,7 @@ The goal of this task is to assess how you translate a Figma design into a clean
 
 ## 🧩 Task
 
-👉 **[View the Figma design here](https://www.figma.com/design/3EZV6GR1RwDd6YlJBvBtrS/FED---TASK?node-id=0-1&t=DsKb8uM2zJ2DVmjb-1)**
+👉 **[View the Figma design here](https://www.figma.com/design/3EZV6GR1RwDd6YlJBvBtrS/FED---TASK?node-id=0-1&t=DsKb8uM2zJ2DVmjb-1)**. Please let us know if you'd prefer edit access before starting the task. Ensure you click **'Present'** in Figma for a preview of the pages hover states and animations.
 
 Your job is to build this UI as closely as possible in **Next.js**, matching the design pixel-perfectly and wiring it up to real data.
 
@@ -22,7 +22,7 @@ Build:
   - The hero image can be exported directly from the Figma file
   - The search bar should filter the job listing (e.g. by title, team, or location)
 - A **Job Listing** component that renders multiple rows
-  - Fetches job data from the API (see below) — there is no local mock data provided, this is required
+  - Fetches job data from the API **not** mock data (see below)
   - Handles **loading** and **error** states
 - A **Job Row** component that matches the Figma layout
 - Each row should include:
@@ -31,13 +31,13 @@ Build:
   - Brand/logo placeholder text
   - Location
   - “View job” button/link
-- Hover interactions on interactive elements (rows, buttons, links), matching the Figma states where shown
+- Hover interactions on interactive elements (rows, buttons, links), matching the Figma states where shown.
 
 ---
 
 ## 🔌 Data source
 
-There is no mock data in this project. Fetching real job data from the following API is **required**:
+Fetching real job data from the following API is **required**:
 
 ```
 https://test.madebywiser.com/next/v1/vacancies
@@ -76,8 +76,8 @@ This task covers both design accuracy and engineering judgement:
 - Spacing (padding, margins, gaps)
 - Typography hierarchy
 - Button styling and hover interactions
-- Responsiveness — the design includes a mobile layout, and we expect this to be polished without being prompted
-- Accessibility — sensible semantic HTML, keyboard support, and ARIA where appropriate, without being prompted
+- Responsiveness — the design includes a mobile layout, and we expect this to be polished
+- Accessibility — sensible semantic HTML, keyboard support, and ARIA where appropriate
 - Clean, readable component structure
 - A sensible data-fetching approach, with loading and error states handled
 - Sensible handling of missing/empty fields (schema validation, e.g. zod/yup)
@@ -91,6 +91,16 @@ Feel free to stick with system fonts — no need to match the exact typeface.
 
 - Favourite functionality
 - A navigation bar (only needed if you’re adding the favourite functionality)
+
+---
+
+## 🤖 Use of AI
+
+Using AI tools (Copilot, ChatGPT, Claude, etc.) is completely fine — they’re part of a modern frontend workflow and we use them too.
+
+What we’re **not** looking for is the task pasted wholesale into an AI with the output submitted untouched. You should understand every line you submit and be able to justify the decisions behind it — the README write-up below is where you demonstrate that thinking, and if you progress to the next stage we’ll ask you to walk us through your code and reasoning.
+
+In short: use AI to help you build and learn, not to build the whole thing for you.
 
 ---
 
